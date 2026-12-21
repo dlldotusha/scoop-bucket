@@ -1,20 +1,20 @@
 {
     "version": "0.0.0",
-    "description": "Manage Codex CLI accounts and quotas in the terminal. Build v0#c1da31c.",
+    "description": "Manage Codex CLI accounts and quotas in the terminal. Build v0#8a8cb6c.",
     "homepage": "https://github.com/dlldotusha/codexer",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dlldotusha/codexer/releases/download/v0%23c1da31c/codexer-windows-amd64.exe#/codexer.exe",
-            "hash": "ca4865a84ba55f1d65cf4f98b9fc1befa607d88aae4cddb5b536ebfa1b047abe"
+            "url": "https://github.com/dlldotusha/codexer/releases/download/v0%238a8cb6c/codexer-windows-amd64.exe#/codexer.exe",
+            "hash": "2a9624ffbb669a8f928be5259033307e86824b561593ddc529d7285d3875523e"
         },
         "32bit": {
-            "url": "https://github.com/dlldotusha/codexer/releases/download/v0%23c1da31c/codexer-windows-x86.exe#/codexer.exe",
-            "hash": "ff7ec9a8bf5fe4a15a3719a75aea9dd6c4112e1e4bf01e4dae0995bc3f5c1485"
+            "url": "https://github.com/dlldotusha/codexer/releases/download/v0%238a8cb6c/codexer-windows-x86.exe#/codexer.exe",
+            "hash": "fb91ec2df29da19868158123d01e23be8a7b6471d3d7cb4efbb5eace3f5e7a65"
         },
         "arm64": {
-            "url": "https://github.com/dlldotusha/codexer/releases/download/v0%23c1da31c/codexer-windows-arm64.exe#/codexer.exe",
-            "hash": "aee2092eb066a61943e154718c70ce352e04faa1bede6af5edfcad3cd90d7c90"
+            "url": "https://github.com/dlldotusha/codexer/releases/download/v0%238a8cb6c/codexer-windows-arm64.exe#/codexer.exe",
+            "hash": "488cdaba50e2453a6f87c674bdfd6707feb099260b7b9b4a7a94ff18296f6730"
         }
     },
     "bin": "codexer.exe"
